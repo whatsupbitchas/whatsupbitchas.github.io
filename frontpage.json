@@ -12,6 +12,10 @@
       "maxAgeDays": 14
     }
   },
-  "follows": [],
+  "follows": [
+    {
+      "url": "https://nyaakov.github.io/feed.xml"
+    }
+  ],
   "picks": []
 }
