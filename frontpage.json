@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "site": {
+    "title": "Whatsupbitch",
+    "tagline": "",
+    "author": "",
+    "url": "https://whatsupbitchas.github.io/",
+    "refreshMinutes": 10,
+    "inbox": {
+      "perFeed": 20,
+      "maxItems": 500,
+      "maxAgeDays": 14
+    }
+  },
+  "follows": [],
+  "picks": []
+}
