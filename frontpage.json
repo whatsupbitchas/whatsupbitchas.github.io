@@ -33,6 +33,9 @@
     },
     {
       "url": "https://rss.arxiv.org/rss/eess.IV?"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/q-bio.NC?"
     }
   ],
   "picks": [
