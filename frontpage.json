@@ -60,6 +60,9 @@
     },
     {
       "url": "https://news.google.com/rss/search?q=Antwerpen&hl=nl-BE&gl=BE&ceid=BE:nl"
+    },
+    {
+      "url": "https://feeds.npr.org/1001/rss.xml"
     }
   ],
   "picks": [
