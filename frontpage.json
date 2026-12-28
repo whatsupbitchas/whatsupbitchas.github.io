@@ -21,6 +21,9 @@
     },
     {
       "url": "https://rss.arxiv.org/rss/cs.LG"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/cs.CV"
     }
   ],
   "picks": [
