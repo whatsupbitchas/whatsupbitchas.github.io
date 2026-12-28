@@ -42,6 +42,9 @@
     },
     {
       "url": "https://rss.arxiv.org/rss/stat.ME?"
+    },
+    {
+      "url": "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml"
     }
   ],
   "picks": [
