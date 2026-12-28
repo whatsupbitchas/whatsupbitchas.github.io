@@ -57,6 +57,9 @@
     },
     {
       "url": "https://www.politico.eu/feed/"
+    },
+    {
+      "url": "https://news.google.com/rss/search?q=Antwerpen&hl=nl-BE&gl=BE&ceid=BE:nl"
     }
   ],
   "picks": [
