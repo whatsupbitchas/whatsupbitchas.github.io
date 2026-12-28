@@ -63,6 +63,9 @@
     },
     {
       "url": "https://feeds.npr.org/1001/rss.xml"
+    },
+    {
+      "url": "https://feeds.washingtonpost.com/rss/national"
     }
   ],
   "picks": [
