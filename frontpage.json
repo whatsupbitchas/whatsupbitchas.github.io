@@ -45,6 +45,9 @@
     },
     {
       "url": "https://www.inquirer.com/arc/outboundfeeds/rss/?outputType=xml"
+    },
+    {
+      "url": "https://www.thefp.com/feed"
     }
   ],
   "picks": [
