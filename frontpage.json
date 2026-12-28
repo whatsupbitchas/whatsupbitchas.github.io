@@ -30,6 +30,9 @@
     },
     {
       "url": "https://rss.arxiv.org/rss/stat.ML?"
+    },
+    {
+      "url": "https://rss.arxiv.org/rss/eess.IV?"
     }
   ],
   "picks": [
