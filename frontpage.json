@@ -48,6 +48,9 @@
     },
     {
       "url": "https://www.vrt.be/vrtnws/nl.rss.articles.xml"
+    },
+    {
+      "url": "https://www.vrt.be/vrtnws/en.rss.articles.xml"
     }
   ],
   "picks": [
